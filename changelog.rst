@@ -1,6 +1,12 @@
 Changelog
 =========
 
+Version 0.16.1 (2026-12-04)
+---------------------------
+
+- Fix display list signed conversion error in conversion tools. @Jonko
+- Fix quaternion jumpiness in `md5_2_dsma`. @Jonko
+
 Version 0.16.0 (2026-06-16)
 ---------------------------
 
