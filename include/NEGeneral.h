@@ -209,6 +209,12 @@ void NE_Viewport(int x1, int y1, int x2, int y2);
 ///  @param fovValue FOV [0, ...] in degrees.
 void NE_SetFov(int fovValue);
 
+///  Set the brightness level of a particular screen (respects dual 3D mode).
+///
+///  @param screen Screen (1 = top, 2 = bottom, 3 = both).
+///  @param brightness Brightness (-16 = black, 0 = full brightness, 16 = white)
+void NE_SetBrightness(int screen, int brightness);
+
 /// Set near and far clipping planes.
 ///
 /// @param znear Near plane (f32).
