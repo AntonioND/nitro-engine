@@ -1,6 +1,12 @@
 Changelog
 =========
 
+Version 0.16.2 (2026-12-22)
+---------------------------
+
+- Add `NE_SetBrightness()` to allow setting brightness of a single screen in
+  dual 3D modes. @Jonko
+
 Version 0.16.1 (2026-12-04)
 ---------------------------
 
